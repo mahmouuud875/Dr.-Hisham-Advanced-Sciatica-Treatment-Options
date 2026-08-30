@@ -1,0 +1,3 @@
+User-agent: *
+Disallow:
+Sitemap: https://dr-hisham-advanced-sciatica-treatme.vercel.app/sitemap.xml
